@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deep Dive Room</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #0f1923;
+      color: #ece8e1;
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 20px;
+      text-align: center;
+    }
+    .nav-bar { text-align: left; margin-bottom: 15px; }
+    .back-btn {
+      color: #8b978f;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+    .back-btn:hover { color: #ece8e1; }
+    h1 { color: #ff4655; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 5px; }
+    .subtitle { color: #8b978f; margin-bottom: 25px; }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      background: #1f2731;
+      padding: 15px 25px;
+      border-radius: 8px;
+      border-bottom: 3px solid #ff4655;
+      font-size: 1.3rem;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .question-box {
+      background: #1f2731;
+      padding: 25px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    .prompt { font-size: 1.4rem; font-weight: bold; margin-bottom: 20px; }
+    input[type="text"] {
+      width: 70%;
+      padding: 12px 15px;
+      font-size: 1.1rem;
+      border: 2px solid #ff4655;
+      border-radius: 6px;
+      background: #0f1923;
+      color: white;
+      outline: none;
+    }
+    button {
+      padding: 12px 20px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      background: #ff4655;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin: 5px;
+    }
+    button:hover { background: #d93846; }
+    button.secondary { background: #384452; }
+    button.secondary:hover { background: #4a596b; }
+    .found-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    .badge {
+      padding: 8px 14px;
+      border-radius: 20px;
+      color: #0f1923;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 20px;
+      font-size: 0.85rem;
+    }
+    .legend-item { padding: 4px 10px; border-radius: 4px; color: #0f1923; font-weight: bold; }
+    .hidden { display: none; }
+    .feedback { height: 24px; margin-top: 10px; font-weight: bold; color: #ff4655; }
+  </style>
+</head>
+<body>
+
+  <div class="nav-bar">
+    <a href="index.html" class="back-btn">&larr; Back to All Rooms</a>
+  </div>
+
+  <h1 id="game-title">Loading...</h1>
+  <div class="subtitle" id="game-desc"></div>
+
+  <div id="start-screen">
+    <div class="legend" id="category-legend"></div>
+    <button onclick="startGame()">Start Game</button>
+  </div>
+
+  <div id="play-screen" class="hidden">
+    <div class="top-bar">
+      <div>Time: <span id="timer">180</span>s</div>
+      <div>Score: <span id="score">0</span></div>
+    </div>
+    <div class="question-box">
+      <div style="color: #8b978f; font-size: 0.9rem; margin-bottom: 5px;" id="q-counter"></div>
+      <div class="prompt" id="prompt-text"></div>
+      <input type="text" id="answer-input" placeholder="Type an answer and press Enter..." autocomplete="off">
+      <div class="feedback" id="feedback"></div>
+      <div class="found-list" id="found-answers"></div>
+    </div>
+    <button class="secondary" onclick="nextQuestion()">Next Question &rarr;</button>
+    <button class="secondary" onclick="endGame()">Finish / Give Up</button>
+  </div>
+
+  <div id="end-screen" class="hidden">
+    <h2>Game Over!</h2>
+    <p style="font-size: 1.5rem;">Final Score: <strong id="final-score" style="color: #ff4655;">0</strong></p>
+    <button onclick="location.reload()">Play Again</button>
+    <div id="review-section" style="text-align: left; margin-top: 30px;"></div>
+  </div>
+
+  <script>
+    // Read which JSON file was requested from the URL (?file=...)
+    const params = new URLSearchParams(window.location.search);
+    const jsonFile = params.get('file') || 'valorant-edition.deepdive (1).json';
+
+    let gameData = null;
+    let categoryMap = {};
+    let currentQIndex = 0;
+    let score = 0;
+    let timeLeft = 180;
+    let timerInterval = null;
+    let foundPerQuestion = [];
+
+    fetch('./' + encodeURIComponent(jsonFile))
+      .then(res => {
+        if (!res.ok) throw new Error(`Could not load "${jsonFile}"`);
+        return res.json();
+      })
+      .then(data => {
+        gameData = data;
+        document.title = data.title;
+        document.getElementById('game-title').textContent = data.title;
+        document.getElementById('game-desc').textContent = data.description;
+        timeLeft = data.seconds || 180;
+        document.getElementById('timer').textContent = timeLeft;
+
+        const legend = document.getElementById('category-legend');
+        data.categories.forEach(cat => {
+          categoryMap[cat.id] = cat;
+          legend.innerHTML += `<span class="legend-item" style="background:${cat.color}">${cat.name} (+${cat.points})</span>`;
+        });
+
+        foundPerQuestion = data.questions.map(() => new Set());
+      })
+      .catch(err => {
+        document.getElementById('game-title').textContent = "Room Not Found";
+        document.getElementById('game-desc').textContent = err.message;
+      });
+
+    function startGame() {
+      document.getElementById('start-screen').classList.add('hidden');
+      document.getElementById('play-screen').classList.remove('hidden');
+      loadQuestion(0);
+
+      timerInterval = setInterval(() => {
+        timeLeft--;
+        document.getElementById('timer').textContent = timeLeft;
+        if (timeLeft <= 0) endGame();
+      }, 1000);
+    }
+
+    function loadQuestion(index) {
+      currentQIndex = index;
+      const q = gameData.questions[index];
+      document.getElementById('q-counter').textContent = `Question ${index + 1} of ${gameData.questions.length}`;
+      document.getElementById('prompt-text').textContent = q.prompt;
+      document.getElementById('feedback').textContent = '';
+      
+      const input = document.getElementById('answer-input');
+      input.value = '';
+      input.focus();
+      renderFoundAnswers();
+    }
+
+    document.getElementById('answer-input').addEventListener('keypress', function(e) {
+      if (e.key === 'Enter') checkAnswer();
+    });
+
+    function checkAnswer() {
+      const input = document.getElementById('answer-input');
+      const guess = input.value.trim().toLowerCase();
+      if (!guess) return;
+
+      const q = gameData.questions[currentQIndex];
+      const foundSet = foundPerQuestion[currentQIndex];
+      const feedback = document.getElementById('feedback');
+
+      const match = q.answers.find(ans => {
+        const mainMatch = ans.text.toLowerCase() === guess;
+        const aliasMatch = ans.aliases && ans.aliases.some(a => a.toLowerCase() === guess);
+        return mainMatch || aliasMatch;
+      });
+
+      if (match) {
+        if (foundSet.has(match.text)) {
+          feedback.textContent = "Already found!";
+        } else {
+          foundSet.add(match.text);
+          const cat = categoryMap[match.category] || { points: 10, color: '#ffffff' };
+          score += cat.points;
+          document.getElementById('score').textContent = score;
+          feedback.textContent = "";
+          input.value = '';
+          renderFoundAnswers();
+        }
+      } else {
+        feedback.textContent = "Not on the list!";
+      }
+    }
+
+    function renderFoundAnswers() {
+      const container = document.getElementById('found-answers');
+      container.innerHTML = '';
+      const q = gameData.questions[currentQIndex];
+      const foundSet = foundPerQuestion[currentQIndex];
+
+      foundSet.forEach(ansText => {
+        const ansObj = q.answers.find(a => a.text === ansText);
+        const cat = categoryMap[ansObj.category] || { points: 10, color: '#ccc' };
+        container.innerHTML += `<span class="badge" style="background:${cat.color}">${ansObj.text} (+${cat.points})</span>`;
+      });
+    }
+
+    function nextQuestion() {
+      if (currentQIndex + 1 < gameData.questions.length) {
+        loadQuestion(currentQIndex + 1);
+      } else {
+        endGame();
+      }
+    }
+
+    function endGame() {
+      clearInterval(timerInterval);
+      document.getElementById('play-screen').classList.add('hidden');
+      document.getElementById('end-screen').classList.remove('hidden');
+      document.getElementById('final-score').textContent = score;
+
+      const review = document.getElementById('review-section');
+      review.innerHTML = '<h3>All Possible Answers:</h3>';
+      gameData.questions.forEach((q, idx) => {
+        let html = `<div class="question-box"><strong>${q.prompt}</strong><div class="found-list" style="justify-content:flex-start;">`;
+        q.answers.forEach(ans => {
+          const cat = categoryMap[ans.category] || { points: 10, color: '#ccc' };
+          const found = foundPerQuestion[idx].has(ans.text);
+          html += `<span class="badge" style="background:${cat.color}; opacity:${found ? '1' : '0.45'}">${ans.text} (${cat.points})</span>`;
+        });
+        html += `</div></div>`;
+        review.innerHTML += html;
+      });
+    }
+  </script>
+</body>
+</html>
