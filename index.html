@@ -1,28 +1,58 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>My JSON Website</title>
-  <style>
-    body { font-family: sans-serif; max-width: 800px; margin: 40px auto; line-height: 1.6; }
-    pre { background: #f4f4f4; padding: 15px; border-radius: 5px; overflow-x: auto; }
-  </style>
-</head>
-<body>
-  <h1>My Data</h1>
-  <div id="content">Loading...</div>
 
-  <script>
-    // Replace 'data.json' with your actual filename
-    fetch('./valorant-edition.deepdive (1).json')
-      .then(response => response.json())
-      .then(data => {
-        // Displays the formatted JSON on the page
-        document.getElementById('content').innerHTML = `<pre>${JSON.stringify(data, null, 2)}</pre>`;
-      })
-      .catch(error => {
-        document.getElementById('content').textContent = 'Error loading JSON: ' + error;
-      });
-  </script>
-</body>
-</html>
+  "format": "deep-dive",
+  "version": 2,
+  "title": "valorant edition",
+  "description": "have fun!",
+  "seconds": 180,
+  "categories": [
+    {
+      "id": "plankton",
+      "name": "Plankton",
+      "points": 10,
+      "color": "#afbdcb"
+    },
+    {
+      "id": "too-clever",
+      "name": "Too Clever",
+      "points": 15,
+      "color": "#ffb16b"
+    },
+    {
+      "id": "schooler",
+      "name": "Schooler",
+      "points": 30,
+      "color": "#79cfdf"
+    },
+    {
+      "id": "rare",
+      "name": "Rare",
+      "points": 60,
+      "color": "#6af0bb"
+    },
+    {
+      "id": "deep-cut",
+      "name": "Deep Cut",
+      "points": 85,
+      "color": "#c49aff"
+    },
+    {
+      "id": "krillion",
+      "name": "One in a Krillion",
+      "points": 100,
+      "color": "#ff5896"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Name an agent ability currently in game (before waylay)",
+      "answers": [
+        {
+          "text": "wingman",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "dizzy",
+          "category": "plankton",
+          "aliases": []
+        },
