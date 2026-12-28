@@ -1,0 +1,1062 @@
+{
+  "format": "deep-dive",
+  "version": 2,
+  "title": "valorant edition",
+  "description": "have fun!",
+  "seconds": 180,
+  "categories": [
+    {
+      "id": "plankton",
+      "name": "Plankton",
+      "points": 10,
+      "color": "#afbdcb"
+    },
+    {
+      "id": "too-clever",
+      "name": "Too Clever",
+      "points": 15,
+      "color": "#ffb16b"
+    },
+    {
+      "id": "schooler",
+      "name": "Schooler",
+      "points": 30,
+      "color": "#79cfdf"
+    },
+    {
+      "id": "rare",
+      "name": "Rare",
+      "points": 60,
+      "color": "#6af0bb"
+    },
+    {
+      "id": "deep-cut",
+      "name": "Deep Cut",
+      "points": 85,
+      "color": "#c49aff"
+    },
+    {
+      "id": "krillion",
+      "name": "One in a Krillion",
+      "points": 100,
+      "color": "#ff5896"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "Name an agent ability currently in game (before waylay)",
+      "answers": [
+        {
+          "text": "wingman",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "dizzy",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "moshpit",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "turret",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "alarmbot",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "sloworb",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "updraft",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "boombot",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "headhunter",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "paranoia",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "prowler",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "nanoswarm",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "stim beacon",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "cove",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "healing orb",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "barrier orb",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "cloudburst",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "tailwind",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "snakebite",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "owl drone",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "trapwire",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "spycam",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "paint shells",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "blast pack",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "dismiss",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "curveball",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "shrouded step",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "hoaunt",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "gatecrash",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "high tide",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "aftershock",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "fast lane",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "toxic screen",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "poison cloud",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "recon bolt",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "shock bolt",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "cyber cage",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "leer",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "devour",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "rendevous",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "trademark",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "hot hands",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "blaze",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "dark cover",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "arc rose",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "gravnet",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "seize",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "fakeout",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "guided salvo",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "stealth drone",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "sky smoke",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "razorvine",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "zeropoint",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "shear",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "gravity well",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "nebula",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "sonic sensor",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "barrier mesh",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "trailblazer",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "blindside",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "storm surge",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "fault line",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "relay bolt",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "fragment",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "flashdrive",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "incendiary",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "nova pulse",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "regrowth",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "meddle",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "pick me up",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "flashpoint",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "undercut",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "double tap",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "special delivery",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "high gear",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "guiding light",
+          "category": "krillion",
+          "aliases": []
+        },
+        {
+          "text": "ruze",
+          "category": "krillion",
+          "aliases": []
+        },
+        {
+          "text": "contingency",
+          "category": "krillion",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "prompt": "Name a coach that attended VCT lock//in (disclaimer: my ball knowledge on this topic is 0 so i used twitter followers and valorant earnings)",
+      "answers": [
+        {
+          "text": "XQQ",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "JUNiOR",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "potter",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "Chet",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "alecks",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "Onur",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "mini",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "bzkA",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "fRoD",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "Vlad",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "GAIS",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "SyykoNT",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "pm",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "Autumn",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "termi",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "melofovia",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "Carlão",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "d00mbr0s",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "eMIL",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "mCe",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "neilzinho",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "Ewok",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "BARBARR",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "elmapuddy",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "bail",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "Warbirds",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "HSK",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "pipsoN",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "Salah",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "epic",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "Leazo",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "eraser",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "argency",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "glow",
+          "category": "krillion",
+          "aliases": []
+        },
+        {
+          "text": "Zeus",
+          "category": "krillion",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "prompt": "Name a city that vct has been. (source:liquipedia)",
+      "answers": [
+        {
+          "text": "shanghai",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "paris",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "seoul",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "los angeles",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "berlin",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "istanbul",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "london",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "santiago",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "toronto",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "bangkok",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "Reykjavík",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "madrid",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "sao paulo",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "copenhagen",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "guangzhou",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "hangzhou",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "changsha",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "chiba",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "buenos aires",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "mexico city",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "Évry-Courcouronnes",
+          "category": "krillion",
+          "aliases": []
+        },
+        {
+          "text": "Incheon",
+          "category": "krillion",
+          "aliases": []
+        },
+        {
+          "text": "Inglewood",
+          "category": "krillion",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "prompt": "name a player who has been nr.1 on a platchat list (platchat awards excluded)",
+      "answers": [
+        {
+          "text": "aspas",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "asuna",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "derke",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "chronicle",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "something",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "zekken",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "primmie",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "yay",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "leo",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "cryocells",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "marteen",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "happy cat",
+          "category": "krillion",
+          "aliases": []
+        },
+        {
+          "text": "heavy",
+          "category": "krillion",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "prompt": "change up: name the vct team thats the most MID on the CURRENT official riot games power rankings. (closer = better)\n(48 in total)",
+      "answers": [
+        {
+          "text": "LOUD",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "Team Vitality",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "Leviatán Esports",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "100 Thieves",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "G2 Esports",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "DRAGON RANGER GAMING",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "Team Secret",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "FunPlus Phoenix",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "WOLVES ESPORTS",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "PCIFIC Esports",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "Trace Esports",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "TITAN ESPORTS CLUB",
+          "category": "plankton",
+          "aliases": []
+        },
+        {
+          "text": "NRG",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "GLOBAL ESPORTS",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "Paper Rex",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "Karmine Corp",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "NONGSHIM REDFORCE",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "Xi Lai Gaming",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "GIANTX",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "Bilibili Gaming",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "JD GAMING",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "NOVA ESPORTS",
+          "category": "too-clever",
+          "aliases": []
+        },
+        {
+          "text": "T1",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "Team Liquid",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "MIBR",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "Gen.G",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "Team Heretics",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "VARREL",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "KRÜ Visa",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "ZETA DIVISION",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "Evil Geniuses",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "FURIA",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "ULF Esports",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "ALL GAMERS",
+          "category": "schooler",
+          "aliases": []
+        },
+        {
+          "text": "DetonatioN FocusMe",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "FNATIC",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "BBL Esports",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "Kiwoom DRX",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "TYLOO GAMING",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "NAVI",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "Cloud9",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "EDWARD Gaming",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "Gentle Mates",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "Sentinels",
+          "category": "rare",
+          "aliases": []
+        },
+        {
+          "text": "Eternal Fire",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "Rex Regum Qeon",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "ENVY",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "FULL SENSE",
+          "category": "deep-cut",
+          "aliases": []
+        },
+        {
+          "text": "FUT Esports",
+          "category": "krillion",
+          "aliases": []
+        }
+      ]
+    }
+  ]
+}
